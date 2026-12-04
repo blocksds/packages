@@ -25,7 +25,8 @@ permissions:
 jobs:
   build_linux:
     name: Build Pacman packages (Linux)
-    runs-on: ubuntu-latest
+    #runs-on: ubuntu-latest
+    runs-on: 'ubuntu-24.04'
     strategy:
       fail-fast: false
       matrix:
@@ -294,7 +295,8 @@ jobs:
   generate_website:
     name: Generate website
     needs: [build_linux, build_windows, build_macos]
-    runs-on: ubuntu-latest
+    #runs-on: ubuntu-latest
+    runs-on: 'ubuntu-24.04'
     strategy:
       fail-fast: false
 
@@ -447,7 +449,8 @@ jobs:
     name: Publish website with GitHub pages
     if: contains(github.ref,'refs/heads/master')
     needs: [generate_website]
-    runs-on: ubuntu-latest
+    #runs-on: ubuntu-latest
+    runs-on: 'ubuntu-24.04'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
