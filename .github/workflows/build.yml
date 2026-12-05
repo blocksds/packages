@@ -145,7 +145,8 @@ jobs:
   # https://wonderful.asie.pl/wiki/doku.php?id=getting_started
   build_windows:
     name: Build Pacman packages (Windows)
-    runs-on: windows-latest
+    #runs-on: windows-latest
+    runs-on: windows-2025
     continue-on-error: false
     strategy:
       fail-fast: false
