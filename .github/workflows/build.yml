@@ -175,7 +175,7 @@ jobs:
       - name: Install Wonderful
         shell: msys2 {0}
         run: |
-          mkdir /opt/wonderful
+          mkdir -p /opt/wonderful
           cd /opt/wonderful
 
           wget https://wonderful.asie.pl/bootstrap/wf-bootstrap-windows-x86_64.tar.gz
